@@ -18,4 +18,4 @@
 | 10| Does the machine should be portable or at same place? | It should be portable | F |
 | 11| What is the product to be sealed? | Shirt buttons | O |
 | 12| When you want the machine to be delivered? | At the earliest | O | 
-| 13| What you want for  
+| 13| Do you need a switch or turn on directly? | I need a switch | F |  
