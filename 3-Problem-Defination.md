@@ -1,7 +1,11 @@
  # **NEED STATEMENT**
+
+
  Women are gifted an art of multitasking. Women are in need of saving some time for personal care. So by using **automatic sealing/filling machine** which can save certain amount of time in their daily routine.
   
 # PROBLEM DEFINITION
+***
+
  ## 1. QUESTIONS AND ANSWERS
 
 |**SL NO.** | **QUESTIONS** | **ANSWERS** | **O/F/C** |
@@ -30,17 +34,22 @@
   * Shirt buttons to be sealed
   * Deliver at the earliest 
 
-### PROBLEM DEFINITION VER.1.1
-   Design a Home useable machine which can pack solid products which is light in weight and works on electricity. The products which are to be sealed are the shirt buttons and the machine to delivered at the earliest.
+### PROBLEM DEFINITION VER.1.1 
+
+   Design a Home useable machine which can pack solid products which is light in weight and works on electricity. The products which are to be sealed are 
+   the shirt buttons and the machine to be delivered at the earliest.
 
 ## 3. CONSTRAINTS
 
   * Size to be 1ft 1ft 1.5ft
-  * Cost upto 3000
+  * Cost up to 3000
   * pack only one packet at a time 
   
-### PROBLEM DEFINITION VER.1.2
-    Design a Home useable machine which can pack solid products which is light in weight and works on electricity. The products which are to be sealed are the shirt buttons and the machine to delivered at the earliest. The size of the machine should be 1ft 1ft 1.5ft and the cost of the machine should not excede rs.3000. The machine should pack only one packet at a time.
+### PROBLEM DEFINITION VER.1.2 
+
+    Design a home useable machine which can pack solid products, which is light in weight and works on electricity. The products which are to be sealed 
+    are shirt buttons and the machine to be delivered at the earliest. The size of the machine should be 1ft 1ft 1.5ft and the cost of machine should 
+    not exceed rs.3000. The machine should pack only one packet at a time. 
 
 ## 4. FUNCTIONS
 
@@ -49,5 +58,9 @@
   * Switch to control on and off
 
 ### PROBLEM DEFINITION VER.1.3
-    Design a Home useable machine which can pack solid products which is light in weight and works on electricity. The products which are to be sealed are the shirt buttons and the machine to delivered at the earliest. The size of the machine should be 1ft 1ft 1.5ft and the cost of the machine should not excede rs.3000. The machine should pack only one packet at a time. The machine should indicate after completing th process. The machine should be portable and switch to be introduced to control start and stop of the machine.
+
+    Design a home useable machine which can pack solid products, which is light in weight and works on electricity. The products which are to be sealed 
+    are shirt buttons and the machine to be delivered at the earliest. The size of the machine should be 1ft 1ft 1.5ft and the cost of machine should not 
+    exceed rs.3000. The machine should pack only one packet at a time. The machine should indicate after completing the process. It should be portable an 
+    the switch to be introduced to control start and stop of the machine.
 
