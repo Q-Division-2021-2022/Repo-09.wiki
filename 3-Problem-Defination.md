@@ -14,7 +14,8 @@
 | 6 | Do you want the products to be arranged after sealing? |  Not necessary | O |
 | 7 | What should be the weight of machine? | It should be light weight | O |
 | 8 | Do you want the machine to work on fuel or electricity? | Electricity | O |
-| 9 | Do you want any notification after sealing and filling? | yes| F |
+| 9 | Do you want any notification after sealing and filling? | Yes | F |
 | 10| Does the machine should be portable or at same place? | It should be portable | F |
 | 11| What is the product to be sealed? | Shirt buttons | O |
-| 12| When you want the machine to be delivered? | At the earliest | O |
+| 12| When you want the machine to be delivered? | At the earliest | O | 
+| 13| What you want for  
