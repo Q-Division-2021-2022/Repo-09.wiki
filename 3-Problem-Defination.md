@@ -19,3 +19,14 @@
 | 11| What is the product to be sealed? | Shirt buttons | O |
 | 12| When you want the machine to be delivered? | At the earliest | O | 
 | 13| Do you need a switch or turn on directly? | I need a switch | F |  
+
+## 2. OBJECTIVES
+  
+  * Home use
+  * Packing solids
+  * No need for arrangement
+  * Light weight machine 
+  * Work on electricity
+  * Shirt buttons to be sealed
+  * Deliver at the earliest 
+
