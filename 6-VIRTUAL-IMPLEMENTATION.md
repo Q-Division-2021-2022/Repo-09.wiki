@@ -4,8 +4,7 @@
 2. Outer body of Filling Unit<br /> ![outer body](https://user-images.githubusercontent.com/97112144/154522343-aa868195-effe-4158-ba63-b6fe971c7693.png)<br /><br />
 3. IR sensor unit<br /> ![Ir sensor unit 3d](https://user-images.githubusercontent.com/97112144/154522966-91c7fbc0-e50b-4828-9454-34fd026f5265.png)<br /><br />
 4. a)Rotating disk <br />![sorting unit](https://user-images.githubusercontent.com/97112144/154523626-72b98a37-c812-48b3-b204-38d6d55bbb17.png)<br /><br />
-4 b)filling unit<br /> ![filling unit](https://user-images.githubusercontent.com/97112144/154525592-24b49ca7-0818-4415-9543-34a32267de9c.png)<br /><br />
-4 c) filling unit (bottom view)<br />![bottom](https://user-images.githubusercontent.com/97112144/154525892-69427d85-d028-4862-935c-fcd43c98a36b.png) <br /><br />
+5. Dc motor <br />![dc motor](https://user-images.githubusercontent.com/97112144/154526857-72b8169f-b640-4328-92d7-5b8ffed844b7.png)<br /><br />
 ## circuit diagram
 
 Dc motor<br /><br />
