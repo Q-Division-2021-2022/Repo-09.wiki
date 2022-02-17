@@ -1,1 +1,3 @@
-3D model
+# 3D design 
+## circuit diagram 
+### flow chart
