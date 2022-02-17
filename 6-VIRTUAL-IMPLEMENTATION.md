@@ -5,8 +5,9 @@
 3. IR sensor unit<br /> ![Ir sensor unit 3d](https://user-images.githubusercontent.com/97112144/154522966-91c7fbc0-e50b-4828-9454-34fd026f5265.png)<br /><br />
 4. a)Rotating disk <br />![sorting unit](https://user-images.githubusercontent.com/97112144/154523626-72b98a37-c812-48b3-b204-38d6d55bbb17.png)<br /><br />
 4 b)filling unit<br /> ![filling unit](https://user-images.githubusercontent.com/97112144/154525592-24b49ca7-0818-4415-9543-34a32267de9c.png)<br /><br />
-## circuit diagram<br /><br />
-4 c) filling unit (bottom view)<br />![bottom](https://user-images.githubusercontent.com/97112144/154525892-69427d85-d028-4862-935c-fcd43c98a36b.png)
+4 c) filling unit (bottom view)<br />![bottom](https://user-images.githubusercontent.com/97112144/154525892-69427d85-d028-4862-935c-fcd43c98a36b.png) <br /><br />
+## circuit diagram
+
 Dc motor<br /><br />
 ![1. motor](https://user-images.githubusercontent.com/97112144/154512727-c780bbdf-533c-4a81-b162-b4c47cad9a17.jpg) <br /><br />
 IR SENSOR<br />
