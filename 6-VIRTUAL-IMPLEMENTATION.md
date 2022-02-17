@@ -1,6 +1,6 @@
 # 3D design 
 ![full design verson1.1](https://user-images.githubusercontent.com/97112144/154520854-8a5377d5-4971-42c8-a6cd-5390321fa7da.png)<br />
-1.Storing Unit<br />![1.Holding unti](https://user-images.githubusercontent.com/97112144/154521235-ba57228a-0aa2-4ac5-91b1-38abc2f1af9d.png)<br /><br />
+1.Storing Unit<br />![1.Holding unti](https://user-images.githubusercontent.com/97112144/154527197-a49ca5f5-0d08-4635-a157-384433cf79b4.png)<br /><br />
 2. Outer body of Filling Unit<br /> ![outer body](https://user-images.githubusercontent.com/97112144/154522343-aa868195-effe-4158-ba63-b6fe971c7693.png)<br /><br />
 3. IR sensor unit<br /> ![Ir sensor unit 3d](https://user-images.githubusercontent.com/97112144/154522966-91c7fbc0-e50b-4828-9454-34fd026f5265.png)<br /><br />
 4. a)Rotating disk <br />![sorting unit](https://user-images.githubusercontent.com/97112144/154523626-72b98a37-c812-48b3-b204-38d6d55bbb17.png)<br /><br />
