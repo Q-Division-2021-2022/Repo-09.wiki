@@ -14,4 +14,4 @@ IR SENSOR<br />
 Indication unit<br />
 ![indication unit](https://user-images.githubusercontent.com/97112144/154513953-88f83d8e-2242-4018-9a74-07fe52e6d7cd.png)<br /><br />
 
-### flow chart
+### Flow chart
