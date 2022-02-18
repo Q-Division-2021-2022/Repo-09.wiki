@@ -15,3 +15,8 @@ Indication unit<br />
 ![indication unit](https://user-images.githubusercontent.com/97112144/154513953-88f83d8e-2242-4018-9a74-07fe52e6d7cd.png)<br /><br />
 
 ### Flow chart
+1. LED flowchart<br />
+![led flow chart](https://user-images.githubusercontent.com/97112144/154633667-bd82a872-7c7c-4b3a-b7d4-be509cdc3e0a.png)<br /><br />
+2.IR Sensor flow chart<br />![ir sensor flow chart](https://user-images.githubusercontent.com/97112144/154633788-786757b5-62e1-408e-b0ef-b624cdae5932.png)
+3. DC Motor<br />![dc motor flow chart](https://user-images.githubusercontent.com/97112144/154634041-91e67f56-124b-48c9-b4f7-f95e91f54ab5.png)<br /><br />
+
