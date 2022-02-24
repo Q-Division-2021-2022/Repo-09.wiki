@@ -9,3 +9,5 @@
 |07|Resistors 1kohm|4|Not required|
 |08|Jumper wires male to female and male to male|10 and 10|Not required|
 |09|Wires red yellow and black|20 cm each|Not required|
+|10|Paper box|10|Not required|
+|11|Buttons|some boxes|Not required|
