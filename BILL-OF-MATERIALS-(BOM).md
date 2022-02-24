@@ -7,5 +7,5 @@
 |05|Source of 12 v and 6v|01 and 01 resp|Not required|
 |06|Acrylic sheets|thickness of 5mm|Cutting and bending|
 |07|Resistors 1kohm|4|Not required|
-|08||||
-|||||
+|08|Jumper wires male to female and male to male|10 and 10|Not required|
+|09|Wires red yellow and black|20 cm each|Not required|
