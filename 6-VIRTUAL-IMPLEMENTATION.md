@@ -6,6 +6,8 @@
 4. a)Rotating disk <br />![sorting unit](https://user-images.githubusercontent.com/97112144/154523626-72b98a37-c812-48b3-b204-38d6d55bbb17.png)<br /><br />
 5. Dc motor <br />![dc motor](https://user-images.githubusercontent.com/97112144/154526857-72b8169f-b640-4328-92d7-5b8ffed844b7.png)<br /><br />
 ## circuit diagram
+Complete circuit circuit<br />
+![complete circuit](https://user-images.githubusercontent.com/97112144/155675977-21e7e93c-2928-4adf-adee-ef3ddbd27669.jpg)
 
 Dc motor<br /><br />
 ![1. motor](https://user-images.githubusercontent.com/97112144/154512727-c780bbdf-533c-4a81-b162-b4c47cad9a17.jpg) <br /><br />
