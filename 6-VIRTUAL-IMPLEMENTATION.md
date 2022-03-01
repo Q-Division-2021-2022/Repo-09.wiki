@@ -1,5 +1,7 @@
 # 3D design 
 ![full design verson1.1](https://user-images.githubusercontent.com/97112144/154527197-a49ca5f5-0d08-4635-a157-384433cf79b4.png)<br />
+Front view<br />![front view](https://user-images.githubusercontent.com/97112144/156166869-58135965-ff33-458f-a95e-5bfa861c6133.jpg)<br />
+Side view<br />![side view](https://user-images.githubusercontent.com/97112144/156166859-f6a4fe94-2fa0-41e7-98ab-1b3c476e881b.jpg)<br />
 1.Storing Unit<br />![1.Holding unti](https://user-images.githubusercontent.com/97112144/154527635-0cb6d7cf-8fd7-4a52-8938-576e9a7ad816.png)<br /><br />
 2. Outer body of Filling Unit<br /> ![outer body](https://user-images.githubusercontent.com/97112144/154522343-aa868195-effe-4158-ba63-b6fe971c7693.png)<br /><br />
 3. IR sensor unit<br /> ![Ir sensor unit 3d](https://user-images.githubusercontent.com/97112144/154522966-91c7fbc0-e50b-4828-9454-34fd026f5265.png)<br /><br />
