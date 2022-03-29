@@ -7,9 +7,9 @@
  * I=**1.8Ahr.**
 
 ## Torque Calculation:
-* Total mass of the disk and buttons=
+* Total mass of the disk and buttons=**130grams** or **0.13kg**
 * Radius or perpendicular distance is =**7.5cm.**
 * Acceleration due to gravity=**9.8.**
 * **Torque=(mass)*(acceleration due to gravity)*(perpendicular distance).**
-*       =()*(9.8)*(7.5).
-*       =    kgcm .
+*       =(0.3)*(9.8)*(7.5).
+*       =9.55kgcm.
